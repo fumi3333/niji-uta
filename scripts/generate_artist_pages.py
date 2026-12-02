@@ -19,7 +19,9 @@ from collections import defaultdict, Counter
 from datetime import date
 from urllib.parse import quote
 
-ROOT = r"c:\niji-uta"
+# リポジトリのルート（このスクリプトの1つ上の階層）。
+# 以前は Windows ローカル用の固定パス c:\niji-uta で、CI では動かなかった（2026-12-02 修正）。
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_PATH = os.path.join(ROOT, "data", "song_performances.json")
 BASE_URL = "https://nijiuta.fumiproject.dev"
 BAD_SLUG = re.compile(r'[/\\?#%\s:*<>"|]')
