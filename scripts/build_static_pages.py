@@ -407,6 +407,20 @@ def main():
 
     # 5. sitemap.xml の生成（changefreq, priority 配分）
     today = date.today().isoformat()
+    # 既存URLの lastmod は前回値を引き継ぐ。全件を毎日「今日」に書き換えると
+    # lastmod が信用されず再クロールの優先度が下がるため（2026-12-02 修正）。
+    # /artist/ のエントリは generate_artist_pages.py が管理するので丸ごと引き継ぐ。
+    prev_lastmod = {}
+    prev_artist_entries = []
+    sm_path = os.path.join(ROOT, "sitemap.xml")
+    if os.path.exists(sm_path):
+        prev_xml = open(sm_path, encoding="utf-8").read()
+        for m in re.finditer(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", prev_xml):
+            prev_lastmod[m.group(1)] = m.group(2)
+        prev_artist_entries = [
+            m.group(0) for m in re.finditer(r"  <url>.*?</url>\n", prev_xml)
+            if "/artist/" in m.group(0)
+        ]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for u in urls:
         if u == "/":
@@ -417,7 +431,10 @@ def main():
             pr, freq = "0.8", "weekly"
         else:
             pr, freq = "0.6", "monthly"
-        sm += f"  <url><loc>{BASE}{u}</loc><lastmod>{today}</lastmod><changefreq>{freq}</changefreq><priority>{pr}</priority></url>\n"
+        # トップとランキング系は毎日内容が変わるので常に今日、それ以外は前回値を引き継ぐ
+        lm = today if u in ["/", "/popular/", "/utattemita/"] else prev_lastmod.get(f"{BASE}{u}", today)
+        sm += f"  <url><loc>{BASE}{u}</loc><lastmod>{lm}</lastmod><changefreq>{freq}</changefreq><priority>{pr}</priority></url>\n"
+    sm += "".join(prev_artist_entries)
     sm += "</urlset>\n"
     write("sitemap.xml", sm)
 
