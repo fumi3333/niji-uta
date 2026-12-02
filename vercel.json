@@ -13,6 +13,31 @@
       "permanent": true
     },
     {
+      "source": "/song/(.*).html",
+      "destination": "/song/$1/",
+      "permanent": true
+    },
+    {
+      "source": "/liver/(.*).html",
+      "destination": "/liver/$1/",
+      "permanent": true
+    },
+    {
+      "source": "/artist/(.*).html",
+      "destination": "/artist/$1/",
+      "permanent": true
+    },
+    {
+      "source": "/popular.html",
+      "destination": "/popular/",
+      "permanent": true
+    },
+    {
+      "source": "/utattemita.html",
+      "destination": "/utattemita/",
+      "permanent": true
+    },
+    {
       "source": "/setlist",
       "destination": "/",
       "permanent": true
