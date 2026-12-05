@@ -603238,5 +603238,44 @@
     "kana_artist": "",
     "kana_liver": "いなみらい",
     "id": 47423
+  },
+  {
+    "title": "目線で目線誘導",
+    "artist": "",
+    "liver": "町田ちま",
+    "date": "2026-12-04",
+    "timestamp": "7:45",
+    "youtube_url": "https://youtu.be/kaM7Y2t58NE?t=465",
+    "type": "youtube-stream",
+    "kana_title": "めせんでめせんゆうどう",
+    "kana_artist": "",
+    "kana_liver": "まちたちま まちだちま まちた ちま まちだちま マチダチマ",
+    "id": 47424
+  },
+  {
+    "title": "でっとらいん",
+    "artist": "",
+    "liver": "町田ちま",
+    "date": "2026-12-04",
+    "timestamp": "35:38",
+    "youtube_url": "https://youtu.be/kaM7Y2t58NE?t=2138",
+    "type": "youtube-stream",
+    "kana_title": "",
+    "kana_artist": "",
+    "kana_liver": "まちたちま まちだちま まちた ちま まちだちま マチダチマ",
+    "id": 47425
+  },
+  {
+    "title": "てんせいりんご！よすんぎ！",
+    "artist": "",
+    "liver": "町田ちま",
+    "date": "2026-12-04",
+    "timestamp": "36:20",
+    "youtube_url": "https://youtu.be/kaM7Y2t58NE?t=2180",
+    "type": "youtube-stream",
+    "kana_title": "",
+    "kana_artist": "",
+    "kana_liver": "まちたちま まちだちま まちた ちま まちだちま マチダチマ",
+    "id": 47426
   }
 ]
