@@ -603290,5 +603290,57 @@
     "kana_artist": "",
     "kana_liver": "かいだはる かいだせい カイダセイ",
     "id": 47427
+  },
+  {
+    "title": "アンハッピーリフレイン",
+    "artist": "",
+    "liver": "星導ショウ",
+    "date": "2026-12-06",
+    "timestamp": "歌い出し",
+    "youtube_url": "https://youtu.be/KqU_w7pb8g8",
+    "type": "youtube-cover",
+    "kana_title": "あんはっぴーりふれいん",
+    "kana_artist": "",
+    "kana_liver": "ほしどうしょう",
+    "id": 47428
+  },
+  {
+    "title": "歌 枠 開 始",
+    "artist": "",
+    "liver": "Rei7",
+    "date": "2026-12-06",
+    "timestamp": "2:19",
+    "youtube_url": "https://youtu.be/YMgdnxnrIRY?t=139",
+    "type": "youtube-stream",
+    "kana_title": "うた わく かい し",
+    "kana_artist": "",
+    "kana_liver": "Rei7",
+    "id": 47429
+  },
+  {
+    "title": "かんぱーい！！",
+    "artist": "",
+    "liver": "Rei7",
+    "date": "2026-12-06",
+    "timestamp": "2:51",
+    "youtube_url": "https://youtu.be/YMgdnxnrIRY?t=171",
+    "type": "youtube-stream",
+    "kana_title": "",
+    "kana_artist": "",
+    "kana_liver": "Rei7",
+    "id": 47430
+  },
+  {
+    "title": "チャット欄に",
+    "artist": "",
+    "liver": "Rei7",
+    "date": "2026-12-06",
+    "timestamp": "66:15",
+    "youtube_url": "https://youtu.be/YMgdnxnrIRY?t=3975",
+    "type": "youtube-stream",
+    "kana_title": "ちゃっとらんに",
+    "kana_artist": "",
+    "kana_liver": "Rei7",
+    "id": 47431
   }
 ]
