@@ -607021,5 +607021,31 @@
     "kana_artist": "",
     "kana_liver": "しゅのいなな",
     "id": 47714
+  },
+  {
+    "title": "ヤラララ",
+    "artist": "",
+    "liver": "緑仙",
+    "date": "2026-12-19",
+    "timestamp": "歌い出し",
+    "youtube_url": "https://youtu.be/7ARj_TzoweI",
+    "type": "youtube-cover",
+    "kana_title": "やららら",
+    "kana_artist": "",
+    "kana_liver": "りゅーしぇん りゅうしぇん りゅくせん みどりせん ミドリセン",
+    "id": 47715
+  },
+  {
+    "title": "一体いつから",
+    "artist": "",
+    "liver": "倉持めると",
+    "date": "2026-12-19",
+    "timestamp": "歌い出し",
+    "youtube_url": "https://youtu.be/qmUlHwBIxsQ",
+    "type": "youtube-cover",
+    "kana_title": "いったいいつから",
+    "kana_artist": "",
+    "kana_liver": "くらもちめると",
+    "id": 47716
   }
 ]
