@@ -607047,5 +607047,31 @@
     "kana_artist": "",
     "kana_liver": "くらもちめると",
     "id": 47716
+  },
+  {
+    "title": "君を笑顔へご案内！",
+    "artist": "",
+    "liver": "司賀りこ",
+    "date": "2026-12-21",
+    "timestamp": "歌い出し",
+    "youtube_url": "https://youtu.be/HoLgg_uEKuo",
+    "type": "youtube-cover",
+    "kana_title": "くんをえがおへごあんない！",
+    "kana_artist": "",
+    "kana_liver": "つかさがりこ",
+    "id": 47717
+  },
+  {
+    "title": "魔法の絨毯",
+    "artist": "",
+    "liver": "酒寄颯馬",
+    "date": "2026-12-21",
+    "timestamp": "歌い出し",
+    "youtube_url": "https://youtu.be/iI9KA9fTXCo",
+    "type": "youtube-cover",
+    "kana_title": "まほうのじゅうたん",
+    "kana_artist": "",
+    "kana_liver": "さかよりさつうま",
+    "id": 47718
   }
 ]
