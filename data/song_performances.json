@@ -609803,5 +609803,44 @@
     "kana_artist": "",
     "kana_liver": "しゅのいなな",
     "id": 47928
+  },
+  {
+    "title": "again",
+    "artist": "",
+    "liver": "椎名唯華",
+    "date": "2026-12-28",
+    "timestamp": "歌い出し",
+    "youtube_url": "https://youtu.be/aeRUr88YqhU",
+    "type": "youtube-cover",
+    "kana_title": "",
+    "kana_artist": "",
+    "kana_liver": "しいなゆいか しいな ゆいか しぃしぃ しいなただはな シイナタダハナ",
+    "id": 47929
+  },
+  {
+    "title": "エバ",
+    "artist": "",
+    "liver": "司賀りこ",
+    "date": "2026-12-28",
+    "timestamp": "歌い出し",
+    "youtube_url": "https://youtu.be/IEzvChooSfs",
+    "type": "youtube-cover",
+    "kana_title": "えば",
+    "kana_artist": "",
+    "kana_liver": "つかさがりこ",
+    "id": 47930
+  },
+  {
+    "title": "JANE DOE",
+    "artist": "",
+    "liver": "伊波ライ",
+    "date": "2026-12-28",
+    "timestamp": "歌い出し",
+    "youtube_url": "https://youtu.be/NxBtBJQy2-c",
+    "type": "youtube-cover",
+    "kana_title": "",
+    "kana_artist": "",
+    "kana_liver": "いなみらい",
+    "id": 47931
   }
 ]
