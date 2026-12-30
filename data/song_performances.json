@@ -609842,5 +609842,44 @@
     "kana_artist": "",
     "kana_liver": "いなみらい",
     "id": 47931
+  },
+  {
+    "title": "フィナーレ。eill",
+    "artist": "",
+    "liver": "椎名唯華",
+    "date": "2026-12-29",
+    "timestamp": "歌い出し",
+    "youtube_url": "https://youtu.be/o8Y7w2ZRiQk",
+    "type": "youtube-cover",
+    "kana_title": "ふぃなーれ。eill",
+    "kana_artist": "",
+    "kana_liver": "しいなゆいか しいな ゆいか しぃしぃ しいなただはな シイナタダハナ",
+    "id": 47932
+  },
+  {
+    "title": "ニンゲン",
+    "artist": "",
+    "liver": "来栖夏芽",
+    "date": "2026-12-29",
+    "timestamp": "歌い出し",
+    "youtube_url": "https://youtu.be/JTLDSBubfdQ",
+    "type": "youtube-cover",
+    "kana_title": "にんげん",
+    "kana_artist": "",
+    "kana_liver": "くるすなつめ くるす なつめ くるすなつめ クルスナツメ",
+    "id": 47933
+  },
+  {
+    "title": "ヤラララ",
+    "artist": "",
+    "liver": "ましろ",
+    "date": "2026-12-29",
+    "timestamp": "歌い出し",
+    "youtube_url": "https://youtu.be/S7bylRTZNVM",
+    "type": "youtube-cover",
+    "kana_title": "やららら",
+    "kana_artist": "",
+    "kana_liver": "ましろ ましろ マシロ",
+    "id": 47934
   }
 ]
