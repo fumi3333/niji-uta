@@ -612052,5 +612052,18 @@
     "kana_artist": "",
     "kana_liver": "こずえももおと",
     "id": 48101
+  },
+  {
+    "title": "たびだちのうた",
+    "artist": "",
+    "liver": "天宮こころ",
+    "date": "2027-01-01",
+    "timestamp": "歌い出し",
+    "youtube_url": "https://youtu.be/3BlthPapXd4",
+    "type": "youtube-cover",
+    "kana_title": "",
+    "kana_artist": "",
+    "kana_liver": "あまみやこころ あまみゃ てんぐうこころ テングウココロ",
+    "id": 48102
   }
 ]
